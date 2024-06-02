@@ -21,11 +21,11 @@ Essas informações levam a arquivos focados exclusivamente no assunto em quest�
 
 1. - [🤝 Contribuindo](https://github.com/KillovSky/Iris/wiki/%E2%9C%8F%EF%B8%8F-Guia-de-Contribui%C3%A7%C3%A3o)
 2. - [🔐 Segurança](https://github.com/KillovSky/Iris/wiki/%F0%9F%9B%A1%EF%B8%8F-Politicas-de-seguran%C3%A7a)
-3. - [📜 Código de Conduta](https://github.com/KillovSky/Iris/blob/main/.github/CODE_OF_CONDUCT.md)
-4. - [📖 Changelog](https://github.com/KillovSky/Iris/blob/main/.github/CHANGELOG.md)
+3. - [📜 Código de Conduta](https://github.com/KillovSky/Iris/wiki/%F0%9F%92%82-C%C3%B3digo-de-Conduta)
+4. - [📖 Changelog](https://github.com/KillovSky/Iris/wiki/%F0%9F%98%B5%E2%80%8D-Changelog-PT.-1)
 5. - [🔗 Website](https://killovsky.github.io/Iris)
 6. - [💲 Doações](https://github.com/killovsky#-fundings)
-7. - [🖊️ Guia de Modificação](https://github.com/KillovSky/Iris/blob/main/lib/Wiki/Tutorial/Guide.md)
+7. - [🖊️ Guia de Modificação](https://github.com/KillovSky/Iris/wiki/%F0%9F%9A%80-Tutorial-de-Edi%C3%A7%C3%A3o)
 
 ## ❓ O que é a Íris?
 
@@ -41,11 +41,11 @@ Mantemos a segurança deste projeto como uma prioridade. Se você encontrar qual
 
 ## 📜 Código de Conduta
 
-Este projeto segue um [Código de Conduta](https://github.com/KillovSky/Iris/blob/main/.github/CODE_OF_CONDUCT.md) para criar um ambiente inclusivo e respeitoso para todos os colaboradores. Certifique-se de ler e seguir nossas diretrizes para uma colaboração saudável.
+Este projeto segue um [Código de Conduta](https://github.com/KillovSky/Iris/wiki/%F0%9F%92%82-C%C3%B3digo-de-Conduta) para criar um ambiente inclusivo e respeitoso para todos os colaboradores. Certifique-se de ler e seguir nossas diretrizes para uma colaboração saudável.
 
 ## 📖 Changelog
 
-Para verificar as últimas alterações, melhorias e correções neste projeto, consulte o nosso [Changelog](https://github.com/KillovSky/Iris/blob/main/.github/CHANGELOG.md).
+Para verificar as últimas alterações, melhorias e correções neste projeto, consulte o nosso [Changelog](https://github.com/KillovSky/Iris/wiki/%F0%9F%98%B5%E2%80%8D-Changelog-PT.-1).
 
 ## 🔗 Website
 
@@ -61,10 +61,10 @@ Essa versão do Projeto Íris ainda está em desenvolvimento, alguns bugs são e
 
 ## 📚 Guias de Instalação
 
-1. [Termux](https://github.com/KillovSky/Iris/blob/main/lib/Wiki/Install/Termux.md)
-2. [Windows](https://github.com/KillovSky/Iris/blob/main/lib/Wiki/Install/Windows.md)
-3. [Linux](https://github.com/KillovSky/Iris/blob/main/lib/Wiki/Install/Linux.md)
-4. [Universal (Instalação Automática)](https://github.com/KillovSky/Iris/blob/main/lib/Wiki/Install/Universal.md)
+1. [Termux](https://github.com/KillovSky/Iris/wiki/%F0%9F%93%B1-Instalar-no-Termux)
+2. [Windows](https://github.com/KillovSky/Iris/wiki/%F0%9F%96%A5%EF%B8%8F-Instalar-no-Windows)
+3. [Linux](https://github.com/KillovSky/Iris/wiki/%F0%9F%90%A7-Instalar-no-Linux-PC)
+4. [Universal (Instalação Automática)](https://github.com/KillovSky/Iris/wiki/%F0%9F%8C%8E-Instala%C3%A7%C3%A3o-Universal-(B%C3%81SICA))
 
 - Se puder, ajude a melhorar nossos guias adicionando tutoriais, precisamos do seguintes sistemas ainda: MacOS, Solaris, Free/Open BSD, Aix ou qualquer outro guia relativo a um sistema que já não exista, você pode fazer guias para usos de VPS também.
 - Se desejar ajuda com sua instalação em tarefas simples após instalar a Íris, experimente usar `npm run toolbox`, isto é uma ferramenta que automatiza dezenas de tarefas, como atualizar, reinstalar e configurar.
@@ -85,7 +85,7 @@ Não estarei utilizando de suporte no WhatsApp, então você possui apenas essas
 
 ## 🖊️ Guia de Modificação
 
-Se você tem interesse em desenvolver comandos, contribuir ou explorar a funcionalidade da `envInfo`, recomendamos a leitura do nosso guia de programação de comandos, disponível [clicando aqui](https://github.com/KillovSky/Iris/blob/main/lib/Wiki/Tutorial/Guide.md). Vale ressaltar que, caso você seja iniciante em programação, é aconselhável adquirir conhecimentos básicos por meio de cursos ou guias introdutórios, pois não oferecemos suporte e ajuda para aqueles que ainda não possuem familiaridade com programação, isso é, aqueles que não sabem editar arquivos de configuração ou não sabem informática básica.
+Se você tem interesse em desenvolver comandos, contribuir ou explorar a funcionalidade da `envInfo`, recomendamos a leitura do nosso guia de programação de comandos, disponível [clicando aqui](https://github.com/KillovSky/Iris/wiki/%F0%9F%9A%80-Tutorial-de-Edi%C3%A7%C3%A3o). Vale ressaltar que, caso você seja iniciante em programação, é aconselhável adquirir conhecimentos básicos por meio de cursos ou guias introdutórios, pois não oferecemos suporte e ajuda para aqueles que ainda não possuem familiaridade com programação, isso é, aqueles que não sabem editar arquivos de configuração ou não sabem informática básica.
 
 ## 🚀 Finalização
 
