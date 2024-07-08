@@ -18,3 +18,7 @@
 ## 🆕 Changelogs
 - [Changelog PT. 1](https://github.com/KillovSky/Iris/wiki/%F0%9F%98%B5%E2%80%8D-Changelog-PT.-1)
 - [Changelog PT. 2](https://github.com/KillovSky/Iris/wiki/%F0%9F%99%83-Changelog-PT.-2)
+
+## 🤝 Integrações
+- [Via Post](https://github.com/KillovSky/Iris/wiki/%E2%9C%89%EF%B8%8F-Via-Post)
+- [Via Tasker](https://github.com/KillovSky/Iris/wiki/%E2%9A%99%EF%B8%8F-Via-Tasker)
