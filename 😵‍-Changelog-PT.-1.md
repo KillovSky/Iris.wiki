@@ -32,6 +32,59 @@ A voz ecoou seu último suspiro.
 ## 📇 Sumário de Atualizações
 
 <details>
+  <summary><code>1.1.5 - 07/07/2024 🌿 <strong>[KEKIK RELEASE]</strong></code></summary>
+<!-- Em minhas jornadas por terras desconhecidas, provei os frutos radiantes sob o sol e envolvidos por uma aura branca. Um dia, um ser celestial me confrontou com a escolha de ir em paz ou força. Resistindo à despedida, fui obrigado a ver as proezas do Senhor. Vi os cordeiros abrirem os selos, do primeiro ao quinto, e ouvi criaturas proclamarem com vozes como trovões. Um cavalo branco emergiu diante de mim, e o inferno seguia com ele. Junto a ele, outros vieram montados, cada um liderando seu exército. Presenciei sua ira e milagres por um tempo sem fim, até que desistir parecia inevitável. Então, um anjo reapareceu: "Quando chegaste aqui, ofereceram-te a escolha de partir. Escolheste ficar, mas diante de nosso Deus, ofereço-te novamente: prepara-te e vai". Sem asas para voar entre mundos, sem vontade para viver, de que adiantava a ir? Questionei a oferta sem decidir, e o anjo lamentou que minha alma preferisse afundar com todos, a engolir minha gula, orgulho e ira, partindo. Testemunhei o sexto cordeiro abrir seu selo, e houve um grande tremor; o sol escureceu e a lua se tingiu de sangue. Clamei pelo perdão, pois os pecadores não sabiam o que faziam. Vi o último cordeiro abrir o sétimo e derradeiro selo, e houve um silêncio nos céus. Sete trombetas foram entregues aos sete anjos; ouvi vozes, trovões, relâmpagos e um terremoto. Uma voz poderosa ressoou nos céus: "Ide e derramai sobre a Terra as sete taças da ira de Deus". Chamas consumiram tudo, mares se tornaram sangue, e o céu se obscureceu. A vida desvaneceu em cinzas, deixando apenas a consciência, onde o mar de luzes ainda reflete a vontade do Senhor. -->
+
+### Mural
+- Conforme dito antes, estou muito ocupado e as atualizações serão demoradas, mas ocorrerão.
+
+### Melhorias e Correções
+1. **Docs**
+    - Documentos migrados para o [GitHub Wiki](https://github.com/KillovSky/Iris/wiki).
+
+2. **Chat**
+    - Adicionado sistema diminutivo para os comandos de chat.
+
+3. **Wait**
+    - Adicionado as configurações de permissão de mensagem de espera onde não haviam.
+
+4. **Banner**
+    - JoJo está ocupado com a faculdade, estarei fazendo os Banners dessa vez, tenham paciência, não sou dos melhores nisso.
+
+5. **Menu**
+    - Adicionado modo de envio sem imagem usando `-text`.
+
+6. **SQL**
+    - Sistema de auto-limpeza por data, assim a database vai ficar sempre no tamanho ideal.
+    - Refeito os scripts de SQL.
+    - **ESTÁ ATUALIZANDO DA VERSÃO 1.1.4 PARA 1.1.5? RODE `npm run fixdb` SÓ UMA VEZ, ANTES DE LIGAR, OU VOCÊ SOFRERÁ FALHAS!**
+
+7. **Logs**
+    - Adicionado `chatId` ao sistema de logs.
+    - Adicionado página web para ver os logs da Íris.
+
+8. **Socket**
+    - Adicionado servidor socket para os logs, mensagens e eventos da Íris.
+    - O que significa que aplicativos como tasker, macrodroid ou até puro bash conseguem criar comandos e controlar a Íris agora!
+
+9. **Join**
+    - Adicionado BASE do sistema de requisição de entrada, ainda em produção.
+
+10. **Baileys**
+    - Atualizado repósitorio do módulo Baileys.
+
+11. **Minify**
+    - Ajustado sistema de minify para os códigos da Íris, note que esse sistema sobrepoe os arquivos originais, então **TOME MUITO CUIDADO!**
+    - Rode via `npm run`.
+
+12. **HTML**
+    - Adicionado sistema de editor de configurações via HTML.
+
+13. **Mais**
+    - Há mais detalhes e edições que corrigem problemas, adicionam detalhes e demais, mas não me lembro adequadamente de todos, então explore os dados da commit.
+</details>
+
+<details>
   <summary><code>1.1.4 - 22/05/2024 🦴 <strong>[SNACK RELEASE]</strong></code></summary>
 <!-- Num reino distante, existia um snack sem nome que ansiava por uma identidade. Dividindo-se em dois, um caminhou para o leste e encontrou uma vila onde ofereceu poderes extraordinários em troca de um nome. Assumindo a forma de Gingy, o homem mais forte, ele acabou consumindo-o, revertendo à sua forma original. Seguindo adiante, encontrou Cookie-Master, o mestre-cuca, e ofereceu habilidades culinárias incomparáveis. Mas a fome o dominou novamente, e ele o devorou também. Ao tentar persuadir Franz, o caçador e lenhador, o mesmo destino se repetiu. Desiludido, o snack dirigiu-se a um majestoso castelo, onde o príncipe doente, Scoobert, lhe prometeu um nome em troca da cura. O snack aceitou, curou o príncipe e foi nomeado. Contudo, a saciedade durou pouco, e ele acabou consumindo o rei, os servos e todos no castelo, sem abandonar o corpo de Scoobert, que lhe derá um nome maravilhoso. Buscando sua outra metade, que havia ido para o oeste, ele a encontrou e disse sobre o nome recém-encontrado. Porém, sua outra metade o respondeu que não precisava de nomes para se ter felicidade, perplexo, o snack nomeado consumiu sua outra metade, se arrependo ao perceber que um nome não significava nada sem alguém para chamar. Em desespero, o snack viajou pelo reino novamente, tentando desfazer o que havia feito. Em cada cidade, em cada vila, ele tentava trazer de volta aqueles que havia consumido. Mas, apesar de seus esforços, só conseguia criar sombras vazias, cada vez com menos essência, até o ponto em que tudo que recriava acabava por estar sem vida. -->
 
