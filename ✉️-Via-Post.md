@@ -27,6 +27,34 @@ Para utilizar este guia, certifique-se de ter:
 - Aqui estão exemplos de como realizar integrações utilizando cURL e outras linguagens populares.
 
 <details>
+<summary>Formato Geral</summary>
+
+```json
+{
+    "username": "seu_username",
+    "password": "sua_senha",
+    "code": "Código JS para executar",
+    "chatId": "id_do_chat",
+    "quoted": false,
+    "message": {
+      "text": "Oi!"
+    }
+  }
+```
+
+- **Header necessário:** `Content-Type: application/json`
+- **Configuração necessária:** `Insecure / Skip TLS / Skip SSL` (Localhost/Certificado autoassinado)
+
+- **Explicação dos parâmetros do exemplo:**
+  - `username`: Seu nome de usuário para autenticação.
+  - `password`: Sua senha para autenticação.
+  - `code`: Código JavaScript opcional para execução.
+  - `chatId`: ID do chat onde a mensagem será enviada.
+  - `quoted`: Boolean (false) ou Object da mensagem a mencionar.
+  - `message`: Objeto contendo a mensagem a ser enviada.
+</details>
+
+<details>
 <summary>cURL + Bash</summary>
 
 #### Exemplo com `cURL`
@@ -84,14 +112,6 @@ if [ $? -ne 0 ]; then
 fi
 ```
 
-- **Explicação dos parâmetros do exemplo:**
-  - `username`: Seu nome de usuário para autenticação.
-  - `password`: Sua senha para autenticação.
-  - `code`: Código JavaScript opcional para execução.
-  - `chatId`: ID do chat onde a mensagem será enviada.
-  - `quoted`: Boolean (false) ou Object da mensagem a mencionar.
-  - `message`: Objeto contendo a mensagem a ser enviada.
-
 </details>
 
 <details>
@@ -121,18 +141,6 @@ response = requests.post(url, headers=headers, data=json.dumps(payload), verify=
 print(response.status_code)
 print(response.json())
 ```
-
-- **Explicação do exemplo em Python:**
-  - `requests.post`: Função para enviar requisição POST.
-  - `headers`: Dicionário para definir o cabeçalho da requisição.
-  - `data=json.dumps(payload)`: Converte o dicionário `payload` para JSON.
-  - `verify=False`: Necessário se estiver conectando via HTTPS com certificado autoassinado.
-  - `username`: Seu nome de usuário para autenticação.
-  - `password`: Sua senha para autenticação.
-  - `code`: Código JavaScript opcional para execução.
-  - `chatId`: ID do chat onde a mensagem será enviada.
-  - `quoted`: Boolean (false) ou Object da mensagem a mencionar.
-  - `message`: Objeto contendo a mensagem a ser enviada.
 
 </details>
 
@@ -173,17 +181,6 @@ axios.post(url, payload, {
     console.error('Erro ao enviar requisição:', error);
 });
 ```
-
-- **Explicação do exemplo em Node.js:**
-  - `axios.post`: Função para enviar requisição POST usando Axios.
-  - `headers`: Objeto para definir o cabeçalho da requisição.
-  - `httpsAgent`: Configuração para lidar com certificados autoassinados.
-  - `username`: Seu nome de usuário para autenticação.
-  - `password`: Sua senha para autenticação.
-  - `code`: Código JavaScript opcional para execução.
-  - `chatId`: ID do chat onde a mensagem será enviada.
-  - `quoted`: Boolean (false) ou Object da mensagem a mencionar.
-  - `message`: Objeto contendo a mensagem a ser enviada.
 
 </details>
 
@@ -228,14 +225,5 @@ response = http.request(request)
 puts "Status: #{response.code}"
 puts "Resposta: #{response.body}"
 ```
-
-- **Explicação do exemplo em Ruby:**
-  - `headers`: Objeto para definir o cabeçalho da requisição.
-  - `username`: Seu nome de usuário para autenticação.
-  - `password`: Sua senha para autenticação.
-  - `code`: Código JavaScript opcional para execução.
-  - `chatId`: ID do chat onde a mensagem será enviada.
-  - `quoted`: Boolean (false) ou Object da mensagem a mencionar.
-  - `message`: Objeto contendo a mensagem a ser enviada.
 
 </details>
