@@ -32,6 +32,71 @@ A voz ecoou seu último suspiro.
 ## 📇 Sumário de Atualizações
 
 <details>
+  <summary><code>1.1.6 - 11/08/2024 🐟 <strong>[FISH RELEASE]</strong></code></summary>
+<!-- May our paths cross again, allowing us to appreciate the hidden wonders woven into this future story. Until then, I keep you close to my heart, waiting for the day when our destinies align once again. -->
+
+# IMPORTANTE
+- Devido a alguns problemas de saúde um pouco mais sérios (explicarei melhor abaixo), a atualização do projeto pode demorar mais do que o habitual. Felizmente, isso não compromete o andamento do projeto a ponto de cancelamento.
+- Recentemente, tive algumas suspeitas de problemas cardíacos e estou recebendo o tratamento adequado. Meu médico recomendou descanso e o uso de medicamentos mais fortes, o que diminuiu o tempo que consigo dedicar à programação por conta dos efeitos colaterais. No entanto, esses remédios também têm um efeito colateral positivo: aumentam minha concentração, permitindo que eu escreva códigos de forma mais rápida e eficiente, porém com menos tempo livre para tal.
+
+### Mural
+- Atualização realizada às pressas devido aos problemas mencionados acima.
+- Não haverá mais espaço para melhorias, correções e remoções; estarei inserindo todos os detalhes apenas no tópico de 'Detalhes', como abaixo.
+
+### Detalhes
+1. **Reply**
+    - Uso do quoted simplificado; agora, basta digitar `reply`.
+
+2. **GPT**
+    - Inserido suporte a GPT4All, Transformers e todos os modelos compatíveis com eles.
+    - **É NECESSÁRIO UM COMPUTADOR/VPS/HOST MUITO PODEROSO PARA RODAR BEM!**
+    - **A PRIMEIRA UTILIZAÇÃO IRÁ DEMORAR DEVIDO AO DOWNLOAD DO MODELO, AGUARDE E NÃO SE APAVORE!**
+    - **NA ÍRIS, O GPT4ALL É POR PADRÃO MAIS INTELIGENTE E PESADO QUE TRANSFORMERS, MAS ISSO NÃO LIMITA AMBOS, POIS DEPENDE DO MODELO USADO, QUE POR PADRÃO É LEVE EM TRANSFORMERS E PESADO EM GPT4ALL.**
+    - **SE FOR REALIZAR A MUDANÇA DE GPT4ALL PARA TRANSFORMERS, NÃO ESQUEÇA DE CONFIGURAR NOVAMENTE O SISTEMA PELA `CONFIG.JSON`, COMO O MODELO USADO, NÃO FAZER ISSO PODE RESULTAR EM PROBLEMAS DE USO OU INCAPACIDADE DE USO.**
+
+3. **Construct**
+    - Melhorada a função de 'userPlatform'.
+    - Melhorado o sistema de 'ViewOnce'.
+    - Melhorada a função de 'Decrypt'.
+    - Mais detalhes inseridos, como: 'isContact', 'isLocation' e muito mais.
+
+4. **Íris**
+    - Adicionadas configurações para definir a personalidade da Íris, assim como sua idade, sexualidade, gênero e demais.
+    - Qualquer coisa é aceita; basta inserir.
+
+5. **Logs**
+    - Sistema de logs foi convertido em função string para ser compatível com os projetos Ísis, Ceres, Nyx e eventuais novos.
+
+6. **Minigame**
+    - Inserido minigame 'Mix', 'Inverse', 'Encoded', 'Guess', jogos de adivinhação, basicamente.
+
+7. **Diálogos**
+    - Inseridos mais diálogos, como os de IA.
+
+8. **Await**
+    - Inserido sistema para aguardar mensagens específicas dentro de comandos.
+    - Pode levar 5 segundos para ser injetado no Baileys; se usado antes disso, pode ocorrer algum erro, mas não se preocupe, usar novamente funcionará. Apenas aguarde 10 segundos depois de ligar para usar comandos como os novos minigames.
+
+9. **Bash**
+    - Otimizada a função 'getRandomLine' para operar usando o sistema de bash integrado da Íris.
+
+10. **SQL**
+    - Inserido sistema de banco de dados de utilidades, como palavras para os minigames.
+
+11. **Strings**
+    - Inserida função de embaralhar letras em strings, útil para a função minigames.
+
+12. **Terminal**
+    - Aprimorado o funcionamento do terminal para retornar JSONs, rodar plugins como o Projeto Ísis e demais.
+    - Também foi melhorada a segurança, que agora exige a senha do dono para operar.
+    - A porta HTTPS foi convertida para 3000; caso você precise de outra porta ou aleatória, defina `false` ou um número de 1 a 65536 no arquivo `lib\Functions\Works\Terminal\utils.json`, na configuração `httpsPort`.
+
+13. **Outros**
+    - Inseri mais coisas, mas não consigo lembrar exatamente de tudo, explore a commit.
+
+</details>
+
+<details>
   <summary><code>1.1.5 - 07/07/2024 🌿 <strong>[KEKIK RELEASE]</strong></code></summary>
 <!-- Em minhas jornadas por terras desconhecidas, provei os frutos radiantes sob o sol e envolvidos por uma aura branca. Um dia, um ser celestial me confrontou com a escolha de ir em paz ou força. Resistindo à despedida, fui obrigado a ver as proezas do Senhor. Vi os cordeiros abrirem os selos, do primeiro ao quinto, e ouvi criaturas proclamarem com vozes como trovões. Um cavalo branco emergiu diante de mim, e o inferno seguia com ele. Junto a ele, outros vieram montados, cada um liderando seu exército. Presenciei sua ira e milagres por um tempo sem fim, até que desistir parecia inevitável. Então, um anjo reapareceu: "Quando chegaste aqui, ofereceram-te a escolha de partir. Escolheste ficar, mas diante de nosso Deus, ofereço-te novamente: prepara-te e vai". Sem asas para voar entre mundos, sem vontade para viver, de que adiantava a ir? Questionei a oferta sem decidir, e o anjo lamentou que minha alma preferisse afundar com todos, a engolir minha gula, orgulho e ira, partindo. Testemunhei o sexto cordeiro abrir seu selo, e houve um grande tremor; o sol escureceu e a lua se tingiu de sangue. Clamei pelo perdão, pois os pecadores não sabiam o que faziam. Vi o último cordeiro abrir o sétimo e derradeiro selo, e houve um silêncio nos céus. Sete trombetas foram entregues aos sete anjos; ouvi vozes, trovões, relâmpagos e um terremoto. Uma voz poderosa ressoou nos céus: "Ide e derramai sobre a Terra as sete taças da ira de Deus". Chamas consumiram tudo, mares se tornaram sangue, e o céu se obscureceu. A vida desvaneceu em cinzas, deixando apenas a consciência, onde o mar de luzes ainda reflete a vontade do Senhor. -->
 
