@@ -1,54 +1,136 @@
-<!-- Desejávamos o vazio, mas a infinitude revela tudo,  
-Em um horizonte diluído, desvanecem nossos anseios.  
-Como névoa etérea, pairam os sonhos,  
-E segredos sussurram as estrelas distantes  
-Nas sombras de suas chamas, que iluminam as luzes.
+<!-- Na penumbra eterna, onde o eco sussurra sombras sinistras,
+A chama agoniza em um lamento enlouquecedor,
+Destinos indecisos e histórias perdidas se entrelaçam,
+No reino esquecido, além da lógica, onde almas vagam desprovidas de luz.
 
-Caminhávamos por esperanças de labirintos,  
-Marcados pela saudade e desejo, com passos pesados.  
-Cada chama, um caminho; cada bifurcação, uma escolha,  
-Um eco perdido nas brumas do desejo.
+Alimentada por murmúrios de trevas, a sombra renasce,
+Nos confins do esquecimento, sua história macabra se forma,
+Onde a luz desiste de brilhar, e a alma se divide em agonia,
+No vazio etéreo, sombras e luz selaram um pacto de desespero.
 
-Nos crepúsculos intermináveis que se tornavam dias,  
-E na noite, que lançava um véu sobre verdades ocultas,  
-Pesava sobre nossas almas a gravidade da vida,  
-Enquanto buscávamos nas fendas do existir significado,  
-Pecadores em busca de salvação em mais um dia.
+A chama, extinta em sua forma física, ecoa nas almas corrompidas,
+Que foram arrastadas entre as dimensões desprovidas de luz,
+Na obscuridade, uma presença se mantém, desafiando a esperança,
+Pois nem toda escuridão é desprovida de uma centelha de tormento e clareza.
 
-Mas, ao encarar a jornada, o abismo,  
-Compreendemos a cruel ironia,  
-Pois, ao saltar nas sombras,  
-Vislumbramos as coisas da infinitude.
+Sua lembrança persiste, e sua chama silenciosa dança,
+Em um ciclo eterno onde destinos se entrelaçam na desolação,
+A dualidade da escuridão e da luz desafia vossa razão,
+E na fronteira entre terror e renascimento, uma pergunta sempre ecoa:
 
-Por isso, aspirávamos ao nada,  
-Mas ele nos leva, inevitavelmente, ao infinito,  
-E esse infinito é o que nos torna vazios.  
-Mas como podemos viver e ser humanos,  
-Se a infinitude sempre se revela na busca? -->
+"Inaceso, a chama da vida que possuis ainda cintila digna de
+conduzir-te a um ciclo inatingível?" -->
 
-## 🏠 Página Inicial
-- [Homepage](https://github.com/KillovSky/Iris/wiki/%F0%9F%8F%A0-P%C3%A1gina-Inicial)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/KillovSky/Iris/main/.github/Banner.png" width="512" height="288" alt="Banner da Íris">
+</p>
 
-## ⚙️ Instruções de Instalação
-- [Instalar no Linux PC](https://github.com/KillovSky/Iris/wiki/%F0%9F%90%A7-Instalar-no-Linux-PC)
-- [Instalar no Termux](https://github.com/KillovSky/Iris/wiki/%F0%9F%93%B1-Instalar-no-Termux)
-- [Instalar no Windows](https://github.com/KillovSky/Iris/wiki/%F0%9F%96%A5%EF%B8%8F-Instalar-no-Windows)
-- [Instalação Universal (BÁSICA)](https://github.com/KillovSky/Iris/wiki/%F0%9F%8C%8E-Instala%C3%A7%C3%A3o-Universal-(B%C3%81SICA))
+<h1 align="center">Projeto Íris - Core v2.0.0 <em>Coffee</em></h1>
 
-## 📝 Documentação
-- [Tutorial de Edição](https://github.com/KillovSky/Iris/wiki/%F0%9F%9A%80-Tutorial-de-Edi%C3%A7%C3%A3o)
+<p align="center">
+  <a href="https://github.com/KillovSky/Iris/blob/main/LICENSE"><img alt="Licença MIT" src="https://img.shields.io/github/license/KillovSky/Iris?color=blue&label=Licença&style=flat-square"></a>
+  <a href="https://github.com/KillovSky/Iris/blob/main/CHANGELOG.md"><img alt="Versão" src="https://img.shields.io/github/package-json/v/KillovSky/Iris?label=Versão&style=flat-square"></a>
+  <a href="https://github.com/KillovSky/Iris/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/KillovSky/Iris/ci.yml?label=CI&style=flat-square"></a>
+  <a href="https://github.com/KillovSky/Iris/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/KillovSky/Iris?label=Stars&style=flat-square"></a>
+  <a href="https://discord.gg/ZtN9UH7XZu"><img alt="Discord" src="https://img.shields.io/badge/Discord-Comunidade-5865F2?style=flat-square&logo=discord"></a>
+</p>
 
-## 👮 Políticas e Diretrizes
-- [Código de Conduta](https://github.com/KillovSky/Iris/wiki/%F0%9F%92%82-C%C3%B3digo-de-Conduta)
-- [Guia de Contribuição](https://github.com/KillovSky/Iris/wiki/%E2%9C%8F%EF%B8%8F-Guia-de-Contribui%C3%A7%C3%A3o)
-- [Políticas de Segurança](https://github.com/KillovSky/Iris/wiki/%F0%9F%9B%A1%EF%B8%8F-Politicas-de-seguran%C3%A7a)
+## O que é a Íris
 
-## 🆕 Changelogs
-- [Changelog PT. 1](https://github.com/KillovSky/Iris/wiki/%F0%9F%98%B5%E2%80%8D-Changelog-PT.-1)
-- [Changelog PT. 2](https://github.com/KillovSky/Iris/wiki/%F0%9F%99%83-Changelog-PT.-2)
+A Íris é uma bot de WhatsApp de código aberto, escrita em TypeScript e
+organizado em plugins. A conexão usa o Baileys, e o núcleo (`Kernel` e
+`EventBus`) é pequeno: comandos, painel web, banco de dados e demais recursos
+são plugins carregados na inicialização. Os módulos não se importam entre si;
+eles se encontram pelo plugin `iris/indexer`.
 
-## 🤝 Integrações
-- [Via Post](https://github.com/KillovSky/Iris/wiki/%E2%9C%89%EF%B8%8F-Via-Post)
-- [Via Tasker](https://github.com/KillovSky/Iris/wiki/%E2%9A%99%EF%B8%8F-Via-Tasker)
-- [Docker Swarm](https://github.com/KillovSky/Iris/wiki/%F0%9F%90%8B-Docker-Swarm)
-- [Docker Standalone](https://github.com/KillovSky/Iris/wiki/%F0%9F%A6%88-Docker-Standalone)
+O projeto também serve como base para quem quer criar o próprio bot: a
+estrutura é documentada e há [exemplos de comandos e plugins](https://github.com/KillovSky/Iris/tree/main/Tutorial).
+
+## O que há na versão 2.0.0
+
+| Recurso | Descrição |
+|---------|-----------|
+| Comandos | 136 comandos em 13 categorias, de jogos e economia a moderação e mídia |
+| Painel web | Terminal, dashboard de conversas, logs, estatísticas e configurações |
+| Comandos dinâmicos | Respostas criadas em um arquivo JSON, sem código |
+| Idiomas | `pt-BR` e `en-US`, com scripts para sincronizar e traduzir |
+| Segurança do painel | Sessões com HMAC e IP, limite de tentativas e TLS |
+| Banco de dados | SQLite via `node:sqlite` ou `better-sqlite3` |
+| Qualidade | TypeScript em modo estrito e CI com typecheck, testes e CodeQL |
+
+## Índice da Wiki
+
+### Instalação
+
+| Plataforma | Guia |
+|------------|------|
+| Qualquer sistema | [Instalação Universal](Instalacao-Universal) |
+| Linux (PC ou VPS) | [Instalar no Linux](Instalacao-Linux) |
+| Android (Termux) | [Instalar no Termux](Instalacao-Termux) |
+| Windows | [Instalar no Windows](Instalacao-Windows) |
+| Docker | [Docker](Docker) |
+
+### Configuração e uso
+
+| Tópico | Guia |
+|--------|------|
+| Configuração inicial | [Configuração](Configuracao) |
+| Terminal web | [Terminal Web](Terminal-Web) |
+| Lista de comandos | [Lista de Comandos](Comandos) |
+| Comandos dinâmicos | [Comandos Dinâmicos](Comandos-Dinamicos) |
+| IA (texto e imagens) | [IA: texto e imagens](IA) |
+| Tradução | [Tradução (i18n)](Traducao) |
+| Atualização | [Como Atualizar](Atualizando) |
+
+### Desenvolvimento
+
+| Tópico | Guia |
+|--------|------|
+| Criando comandos e plugins | [Guia de Desenvolvimento](Desenvolvimento) |
+| Arquitetura | [Arquitetura do Projeto](Arquitetura) |
+| Estrutura de pastas | [Estrutura do Projeto](Estrutura) |
+
+### Comunidade
+
+| Tópico | Guia |
+|--------|------|
+| Como contribuir | [Guia de Contribuição](Contribuicao) |
+| Código de Conduta | [Código de Conduta](Codigo-de-Conduta) |
+| Segurança | [Segurança](Seguranca) |
+| Perguntas frequentes | [FAQ](FAQ) |
+| Resolução de problemas | [Resolução de Problemas](Troubleshooting) |
+| Changelog | [Changelog](Changelog) |
+
+## Instalação rápida
+
+```bash
+git clone https://github.com/KillovSky/Iris.git
+cd Iris
+npm install
+cp databases/config.example.json databases/config.json
+# edite o config.json: yourName, owner e secretKey
+npm start
+```
+
+Na primeira execução, escaneie o QR Code que aparece no terminal em
+**Dispositivos conectados > Conectar dispositivo**, no WhatsApp.
+
+## Comunidade e suporte
+
+| Canal | Link |
+|-------|------|
+| Discord | [discord.gg/ZtN9UH7XZu](https://discord.gg/ZtN9UH7XZu) |
+| Telegram | [t.me/PROJETOIRIS](https://t.me/PROJETOIRIS) |
+| Issues | [github.com/KillovSky/Iris/issues](https://github.com/KillovSky/Iris/issues) |
+| Ko-fi | [ko-fi.com/killovsky](https://ko-fi.com/killovsky) |
+| NPM | [npmjs.com/~killovsky](https://www.npmjs.com/~killovsky) |
+
+O suporte não é prestado pelo WhatsApp. Use o Discord, o Telegram ou as Issues.
+
+## Apoie o projeto
+
+A Íris é gratuita e de código aberto. Se ela é útil para você, considere apoiar
+o desenvolvimento pelo [Ko-fi](https://ko-fi.com/killovsky) ou por
+[outras formas](https://github.com/killovsky#-fundings).
+
+<p align="center">Por <a href="https://github.com/KillovSky">KillovSky</a> e <a href="https://github.com/KillovSky/Iris/graphs/contributors">colaboradores</a> · Licença MIT</p>
